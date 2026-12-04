@@ -1,9 +1,12 @@
-# Обработка банковских операций
+## Чтение CSV и Excel
 
-## Описание:
-Модуль для фильтрации, сортировки, маскирования, генерации банковских операций, а также для работы с JSON, CSV, Excel и конвертации валют.
+Модуль `src.csv_excel_reader` содержит функции для чтения финансовых операций из CSV и Excel.
 
-## Установка:
-### 1. Клонируйте репозиторий:
-```bash
-git clone https://github.com/fura4ch/bank-operations.git
+### read_csv_transactions
+Принимает путь к CSV-файлу и возвращает список словарей с транзакциями.
+
+```python
+from src.csv_excel_reader import read_csv_transactions
+
+transactions = read_csv_transactions("data/transactions.csv")
+read_excel_transactions
