@@ -1,0 +1,3 @@
+id,state,amount,currency
+1,EXECUTED,1000.0,RUB
+2,CANCELED,2000.0,USD
