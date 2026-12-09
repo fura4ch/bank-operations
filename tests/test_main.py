@@ -18,3 +18,4 @@ def test_main_with_filters(mock_input, capsys):
     main()
     captured = capsys.readouterr()
     assert "Привет!" in captured.out
+
