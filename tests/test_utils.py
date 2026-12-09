@@ -88,4 +88,3 @@ class TestProcessBankOperationsExtra:
         categories = ["Перевод организации"]
         result = process_bank_operations(data, categories)
         assert result == {"Перевод организации": 1}
-

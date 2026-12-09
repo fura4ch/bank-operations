@@ -77,5 +77,3 @@ def main() -> None:
         amount = t.get("operationAmount", {}).get("amount", "")
         currency = t.get("operationAmount", {}).get("currency", {}).get("name", "")
         print(f"Сумма: {amount} {currency}")
-
-
