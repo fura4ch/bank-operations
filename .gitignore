@@ -1,3 +1,8 @@
+.env
+.idea/
+__pycache__/
+*.pyc
+reports_output/
 # Python
 __pycache__/
 *.py[cod]
@@ -36,3 +41,4 @@ Thumbs.db
 
 # Логи
 *.log
+
