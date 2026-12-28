@@ -39,3 +39,34 @@ operations = [
 Полная документация по функциям доступна в docstrings модуля processing.py.
 ## Лицензия:
 Этот проект лицензирован по ***лицензии MIT***.
+## Поиск и подсчет операций
+
+Модуль `src.utils` содержит функции для поиска и подсчета операций.
+
+### process_bank_search
+
+Ищет транзакции по строке в описании (с использованием `re`).
+
+```python
+from src.utils import process_bank_search
+
+results = process_bank_search(transactions, "Перевод")
+```
+
+## Запуск приложения
+
+```bash
+poetry run python -m src.main
+```
+
+## E-commerce ядро (ООП)
+
+Реализованы классы `Product` и `Category` в `src/models.py`:
+
+- `Product` — товар (`name`, `description`, `price`, `quantity`).
+- `Category` — категория (`name`, `description`, `products` — список `Product`).
+- Классовые счётчики `Category.category_count` и `Category.product_count`
+  заполняются автоматически при инициализации объектов.
+- `load_from_json(path)` — загрузка категорий и товаров из JSON в объекты.
+
+Тесты: `tests/test_models.py` — инициализация, счётчики, `__repr__`, загрузка из JSON.
